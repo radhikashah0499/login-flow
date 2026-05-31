@@ -4,7 +4,7 @@ A multi-step account creation flow built with React, TypeScript, Vite, and Tailw
 
 ## Submission
 
-- Live deployed URL: Add Vercel/Netlify URL here
+- Live deployed URL: https://login-flow-neon.vercel.app
 - GitHub repository: https://github.com/radhikashah0499/login-flow
 
 ## Tech Stack
